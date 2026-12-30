@@ -1,4 +1,4 @@
-# Password-Security-Checker
+# Password Security Checker
 A Python-based cybersecurity tool that checks password strength and provides security suggestions.
 
 In day-to-day technical processes, brute force attacks have become more powerful and require strong passwords. This tool checks your password strength with simple code. Improvements coming soon.
