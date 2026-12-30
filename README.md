@@ -13,7 +13,7 @@ In day-to-day technical processes, brute force attacks have become more powerful
 ## How to Run
 
 1. Ensure Python is installed on your PC.
-2. Download the `Password-Security-Checker` file.
+2. Download the `code.py` file.
 3. Run it in your terminal:
 
 ```bash
